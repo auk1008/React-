@@ -1,83 +1,46 @@
 
-// import Welcome from "./components/Welcome";
-// import Message from "./components/Message";
-// import UserCard from "./components/UserCard";
+/*
+
+Focus on three core concepts:
+
+  1.useState hook
+  How to store and modify component data.
+
+  2. Handling events
+  onClick, onChange, input events.
+
+  3. Two-way binding
+  Connecting input fields to state for dynamic updates.
+
+  4. Basic interaction patterns
+  Counters, toggles, form handling.
+
+These prepare you for Day 3: useEffect, fetching data, and side effects.
+
+*/
+ 
+// import Counter from "./components/Counter" 
+// import ToggleText from "./components/ToggleText";
+import InputText from "./components/InputText";
+import TodoInput from "./components/TodoInput";
 
 
-// import MyButton from "./components/MyButton";
-
-// import UserList from "./components/UserList";
-
-import Greeting from "./components/Greeting";
-
-function App(props) {
-
-  
-  function handleClick() {
-    alert("Button Clicked!");
-  }
-
-
-  const users = [
-    { name: "Ahmad", age: 21 },
-    { name: "Ali", age: 25 },
-    { name: "Sara", age: 19 }
-  ];
-
-
+export default function App (props) { 
   return (
+    <>
+      <h1> Today tasks </h1>
+      <ul>
+        <li>useState Hooks</li>
+        <li>Handling Events - onClick, onChange, input events</li>
+        <li>Two way binding</li>
+        <li>Basic interaction patterns</li>
+      </ul>
 
-    // Previous content commented out
-    /*
-
-    <div>
-        <h1>GOT - {props.x} Main Characters</h1>
-
-        <Welcome name="Ahmad" />
-        <Message text="Winter is coming!" />
-
-        <UserCard username="jon_snow" age={25} />
-        <UserCard username="arya_stark" age={18} />
-        <UserCard username="sansa_stark" age={22} />
-    </div>
-
-    */
-
-
-    // Button component usage
-
-    /*
-    <div>
-      <h1>Reusable Button Challenge</h1>
-
-      <MyButton text="Click Me" color="skyblue" onClick={handleClick} />
-      <MyButton text="Delete" color="red" onClick={ ()=>{ alert("Deleted!")} } /> 
-
-    </div>  
-    */
-
-
-
-    // Render a list of users (using props)
-    /*
-    <div>
-      <h1>List Rendering Challenge</h1>
-      <UserList users={users} />
-    </div>
-    */
-
-
-
-    // Conditional Rendering Challenge
-
-    <div>
-
-      <h1>Conditional Rendering Challenge</h1>
-      <Greeting isLoggedIn={true} />
-      <Greeting isLoggedIn={false} /> 
-    </div>
-
-  );
+      {/* <Counter />  */}
+      {/* <ToggleText />  */}
+      {/* <InputText /> */}
+      <TodoInput />
+    </>
+  ); 
 }
 
-export default App;
